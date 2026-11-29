@@ -1,0 +1,76 @@
+{
+  "title": "The Night Exhibit",
+  "hook_type": "impossible",
+  "cards": [
+    {
+      "text": "The museum's newest exhibit is my bedroom.",
+      "scene": "house",
+      "photo": "https://images.unsplash.com/photo-1780245994240-e82059cf1ccf?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "xWn4JJfvafg",
+      "photo_credit": "Magic Fan"
+    },
+    {
+      "text": "My unmade bed, my cracked mug, roped off under a placard: \"Night Guard, 2026.\"",
+      "scene": "note",
+      "photo": "https://images.unsplash.com/photo-1591077173893-52be0a2ffbc7?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "VPabIgi7sls",
+      "photo_credit": "Zane Lee"
+    },
+    {
+      "text": "I'm the only one here at night, and it appeared between my rounds.",
+      "scene": "hallway",
+      "photo": "https://images.unsplash.com/photo-1764548430584-2abc6deec2c6?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "nFGbTgc9zGo",
+      "photo_credit": "Joey Zhou"
+    },
+    {
+      "text": "Every night since, it shows whatever I did that day, down to my dirty socks.",
+      "scene": "table",
+      "photo": "https://images.unsplash.com/photo-1536349788264-1b816db3cc13?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "l6BenhrIc2w",
+      "photo_credit": "Becca Schultz"
+    },
+    {
+      "text": "Last night, the lamp was on, and something lay under the covers, facing away.",
+      "scene": "house",
+      "photo": "https://images.unsplash.com/photo-1552858725-693709cc17c7?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "LFHHJP5TTjk",
+      "photo_credit": "Jp Valery"
+    },
+    {
+      "text": "It breathed in time with me. When I held my breath, so did it.",
+      "scene": "hallway",
+      "photo": "https://images.unsplash.com/photo-1640924409227-150d5805ef73?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "bH-DcqKkmQQ",
+      "photo_credit": "Bruno Guerrero"
+    },
+    {
+      "text": "Tonight, the covers were thrown back, and the bed was empty.",
+      "scene": "house",
+      "photo": "https://images.unsplash.com/photo-1605134542908-581a01bc658d?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "N0HdjOto638",
+      "photo_credit": "Susan Wilkinson"
+    },
+    {
+      "text": "The placard now read: \"Gone home.\"",
+      "scene": "dark",
+      "photo": "https://images.unsplash.com/photo-1704737825853-39fcae15d0f6?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "dT3ZcvfY5T8",
+      "photo_credit": "Julian Reijnders"
+    }
+  ],
+  "youtube": {
+    "title": "The Museum's Newest Exhibit Is My Bedroom… #shorts #scarystories",
+    "description": "The museum's newest exhibit is my bedroom. My unmade bed, my cracked mug, roped off under a placard: \"Night Guard, 2026.\"\n\nA new original scary story every night on Whispered After Dark.\n\nPhotos: Magic Fan, Zane Lee, Joey Zhou, Becca Schultz, Jp Valery, Bruno Guerrero, Susan Wilkinson, Julian Reijnders on Unsplash\n\n#scarystories #horror #creepy #shorts",
+    "tags": [
+      "scary stories",
+      "horror",
+      "creepy",
+      "short horror story",
+      "shorts",
+      "whispered after dark",
+      "night shift horror",
+      "museum horror"
+    ]
+  }
+}
