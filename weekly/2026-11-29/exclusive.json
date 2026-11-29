@@ -1,0 +1,230 @@
+{
+  "title": "Two Speakers",
+  "hook_type": "warning",
+  "cards": [
+    {
+      "text": "Never listen to what you say in your sleep.",
+      "scene": "dark",
+      "photo": "https://images.unsplash.com/photo-1793376567644-b379d24c77bb?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "i5F9TVKhmHs",
+      "photo_credit": "Dorian Labbe"
+    },
+    {
+      "text": "I only started recording myself because my downstairs neighbour complained.",
+      "scene": "house",
+      "photo": "https://images.unsplash.com/photo-1777621728037-15a1cc378fa3?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "GfGOZ2QT00Q",
+      "photo_credit": "Yunshuo Qu"
+    },
+    {
+      "text": "I live alone above the bakery I open at four every morning.",
+      "scene": "window",
+      "photo": "https://images.unsplash.com/photo-1685153736384-235190456cd5?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "3YZcYi--R3s",
+      "photo_credit": "Felix Cha"
+    },
+    {
+      "text": "Mr Okafor, below me, said I talk half the night, loud enough to wake him.",
+      "scene": "hallway",
+      "photo": "https://images.unsplash.com/photo-1694480743313-b21fb4120866?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "XMeEcIstUME",
+      "photo_credit": "David Moorhouse"
+    },
+    {
+      "text": "So I downloaded a sleep app that records every sound and labels it.",
+      "scene": "table",
+      "photo": "https://images.unsplash.com/photo-1572576211862-0be2f12f0b6c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "EFAJ-1yzZMc",
+      "photo_credit": "Jerry Wang"
+    },
+    {
+      "text": "The first morning, it had forty minutes of me mumbling under the ticking ceiling fan.",
+      "scene": "house",
+      "photo": "https://images.unsplash.com/photo-1555470100-1728256970aa?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "CN2h4eUbFGw",
+      "photo_credit": "Jason Anderson"
+    },
+    {
+      "text": "Mum always said I sleep-talked as a kid, \"in a voice a bit older than yours.\"",
+      "scene": "note",
+      "photo": "https://images.unsplash.com/photo-1634562876572-5abe57afcceb?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "6FpGIdn45_A",
+      "photo_credit": "Towfiqu barbhuiya"
+    },
+    {
+      "text": "On the third night, the app labelled one clip \"Two speakers.\"",
+      "scene": "dark",
+      "photo": "https://images.unsplash.com/photo-1574283006478-b972c6861ce9?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "7_jpPTmV65E",
+      "photo_credit": "Quentin Schulz"
+    },
+    {
+      "text": "It was me, slurred and sleepy, then a soft voice answering, right beside my pillow.",
+      "scene": "window",
+      "photo": "https://images.unsplash.com/photo-1603726477468-da922b12b8ce?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "G2rwqKGp1dE",
+      "photo_credit": "Nick Wright"
+    },
+    {
+      "text": "It only ever asked one question: \"Is she asleep yet?\"",
+      "scene": "dark",
+      "photo": "https://images.unsplash.com/photo-1637628135434-6b52f832ec5d?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "DJ91hJO3_mI",
+      "photo_credit": "pawel szvmanski"
+    },
+    {
+      "text": "And every night, in my sleep, I answered, \"Not yet.\"",
+      "scene": "house",
+      "photo": "https://images.unsplash.com/photo-1660150912348-9c1b47581e7b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "xj5uidR4bPw",
+      "photo_credit": "Max Harlynking"
+    },
+    {
+      "text": "I told myself it was a radio through the wall, or Mr Okafor's telly.",
+      "scene": "hallway",
+      "photo": "https://images.unsplash.com/photo-1647644191431-750f777351d4?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "1YE2odd2uBo",
+      "photo_credit": "Hiroshi Tsubono"
+    },
+    {
+      "text": "But the app's voice match tagged the other voice \"Unknown.\" Some nights, it tagged mine \"Unknown\" too.",
+      "scene": "table",
+      "photo": "https://images.unsplash.com/photo-1658817774203-341b9b9e67a4?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "8LxzP_akSlg",
+      "photo_credit": "Saad Jameel"
+    },
+    {
+      "text": "I started sleeping with the lamp on and a chair jammed under the door handle.",
+      "scene": "door",
+      "photo": "https://images.unsplash.com/photo-1769971343851-6cb873927415?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "15OyFVQWelo",
+      "photo_credit": "Alicia Christin Gerald"
+    },
+    {
+      "text": "Each night, the soft voice sounded a little closer to the phone.",
+      "scene": "dark",
+      "photo": "https://images.unsplash.com/photo-1646840299746-0be3a2604eb0?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "TYA-C9cE8Vw",
+      "photo_credit": "Josh Denten"
+    },
+    {
+      "text": "Then one clip caught a chair scraping slowly across my floorboards, away from the door.",
+      "scene": "hallway",
+      "photo": "https://images.unsplash.com/photo-1790009331781-18c9335e3689?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "XHNcVFO96qU",
+      "photo_credit": "Peter Herrmann"
+    },
+    {
+      "text": "In the morning, the chair was back under the handle, exactly where I'd left it.",
+      "scene": "door",
+      "photo": "https://images.unsplash.com/photo-1640442132940-59709da5733c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "2fTBwVNbZoQ",
+      "photo_credit": "Lana Mosiichuk"
+    },
+    {
+      "text": "That clip ended with the voice whispering, \"Not long now.\"",
+      "scene": "dark",
+      "photo": "https://images.unsplash.com/photo-1770668891698-faed64274d4e?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "PjJAE7iX4zA",
+      "photo_credit": "Lu"
+    },
+    {
+      "text": "And my own voice, still asleep, laughing.",
+      "scene": "house",
+      "photo": "https://images.unsplash.com/photo-1552858725-2758b5fb1286?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "DE9MM2voqKc",
+      "photo_credit": "Jp Valery"
+    },
+    {
+      "text": "I barely slept for a week. I burned two whole trays of bread at work.",
+      "scene": "table",
+      "photo": "https://images.unsplash.com/photo-1413745000559-46fdd2d81cd7?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "Azli_kcxRNE",
+      "photo_credit": "Drew Coffman"
+    },
+    {
+      "text": "Then Mr Okafor knocked on my door, embarrassed, holding out his phone.",
+      "scene": "door",
+      "photo": "https://images.unsplash.com/photo-1759722127686-64c79dc12b5c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "dM7s4hGF-ls",
+      "photo_credit": "Declan Sun"
+    },
+    {
+      "text": "He talks in his sleep too, and our flats share one old heating vent.",
+      "scene": "hallway",
+      "photo": "https://images.unsplash.com/photo-1571161808355-bc9bff8982da?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "MnM118FdmUY",
+      "photo_credit": "Andy Li"
+    },
+    {
+      "text": "His app had caught him muttering, \"Is she asleep yet?\" about his late wife.",
+      "scene": "table",
+      "photo": "https://images.unsplash.com/photo-1575674375703-cd4aa1591671?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "9l2JqGNiefo",
+      "photo_credit": "Raphael Bernhart"
+    },
+    {
+      "text": "We laughed until we cried. That night, I slept eight hours straight.",
+      "scene": "window",
+      "photo": "https://images.unsplash.com/photo-1499184949561-704bad5f6cd6?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "Imvn4PWHPcQ",
+      "photo_credit": "freestocks"
+    },
+    {
+      "text": "In the morning, there was one new clip, labelled \"Two speakers.\"",
+      "scene": "note",
+      "photo": "https://images.unsplash.com/photo-1499097828500-fac38e25d327?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "zAZCqNM9Pz4",
+      "photo_credit": "Tom The Photographer"
+    },
+    {
+      "text": "Mr Okafor had texted at midnight: he was at his daughter's farm for the week.",
+      "scene": "forest",
+      "photo": "https://images.unsplash.com/photo-1483982258113-b72862e6cff6?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "1L71sPT5XKc",
+      "photo_credit": "Rosie Sun"
+    },
+    {
+      "text": "The soft voice didn't ask its question this time. It just said, \"Thank you.\"",
+      "scene": "dark",
+      "photo": "https://images.unsplash.com/photo-1643287146701-93c795880dda?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "1e60bqR1Ar0",
+      "photo_credit": "Max van den Oetelaar"
+    },
+    {
+      "text": "The chair was standing beside my bed, facing my pillow.",
+      "scene": "house",
+      "photo": "https://images.unsplash.com/flagged/photo-1558117962-95a20e243ef5?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "Lu_jS_TM8X8",
+      "photo_credit": "Dan V"
+    },
+    {
+      "text": "Tonight, I switched off the fan and lay in the dark, wide awake, listening.",
+      "scene": "window",
+      "photo": "https://images.unsplash.com/photo-1578634466758-1b567a7c79fa?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "u8yVxx62KQg",
+      "photo_credit": "Michael Pfister"
+    },
+    {
+      "text": "At three, right beside my pillow, the soft voice asked, \"Is she asleep yet?\"",
+      "scene": "dark",
+      "photo": "https://images.unsplash.com/photo-1528267326190-cce088effbb9?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "REYx21BRdy0",
+      "photo_credit": "John Su"
+    },
+    {
+      "text": "My mouth answered on its own, in a voice a bit older than mine.",
+      "scene": "house",
+      "photo": "https://images.unsplash.com/photo-1497074367201-25b8d28279e2?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "nb04de6m0rM",
+      "photo_credit": "Alexander Possingham"
+    },
+    {
+      "text": "\"Yes. She's finally asleep. Come in.\"",
+      "scene": "dark",
+      "photo": "https://images.unsplash.com/photo-1730297221516-ddcce835c672?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "P5UhPJdy8Oc",
+      "photo_credit": "Ethan Shi"
+    }
+  ]
+}

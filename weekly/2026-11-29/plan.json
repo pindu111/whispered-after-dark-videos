@@ -1,0 +1,14 @@
+{
+  "title": "Don't Fall Asleep to These | 8 Original Scary Stories",
+  "teaser": "A dog that came home from the woods wrong, a game of Marco Polo answered by the lake itself, and a sleep app that records a second voice beside the narrator's pillow.",
+  "stories": [
+    "stories/015-since-tuesday.json",
+    "stories/016-marco-polo.json",
+    "stories/017-the-early-ride.json",
+    "stories/018-the-cellar-voice.json",
+    "stories/019-the-late-wave.json",
+    "stories/020-the-open-call.json",
+    "stories/021-nearly-home.json"
+  ],
+  "exclusive": "weekly/2026-11-29/exclusive.json"
+}
