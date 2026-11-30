@@ -1,0 +1,76 @@
+{
+  "title": "Tomorrow's Door",
+  "hook_type": "warning",
+  "cards": [
+    {
+      "text": "Don't open tomorrow's advent door tonight.",
+      "scene": "door",
+      "photo": "https://images.unsplash.com/photo-1606844358484-ab8725cab420?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "ZQR6tUBPAxw",
+      "photo_credit": "Bianca Ackermann"
+    },
+    {
+      "text": "Behind every little door is a tiny painting of my flat, one night ahead.",
+      "scene": "note",
+      "photo": "https://images.unsplash.com/photo-1767022770751-0fa7e3786f62?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "8LrMlG7El7U",
+      "photo_credit": "Intricate Explorer"
+    },
+    {
+      "text": "Door three showed my mug smashed on the kitchen floor. The next night, it fell.",
+      "scene": "table",
+      "photo": "https://images.unsplash.com/photo-1724230442706-308be72fa4c8?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "lL5nNiknBHw",
+      "photo_credit": "Francesco Ungaro"
+    },
+    {
+      "text": "Door five showed my bedroom window, painted from outside. I live four floors up.",
+      "scene": "window",
+      "photo": "https://images.unsplash.com/photo-1765300012968-2c4ceb1d99c4?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "q8_821HmamM",
+      "photo_credit": "Juan Pablo"
+    },
+    {
+      "text": "Each night since, it's been painted from one step closer: the hallway, then my doorway.",
+      "scene": "hallway",
+      "photo": "https://images.unsplash.com/photo-1607694418429-5cfe3b73bb35?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "rBhjFO4Lw8U",
+      "photo_credit": "Bern Fresen"
+    },
+    {
+      "text": "Tonight, I opened tomorrow's door early, to see where it would be.",
+      "scene": "door",
+      "photo": "https://images.unsplash.com/photo-1680391813287-c74808128cf4?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "H-HcVUutT3A",
+      "photo_credit": "ZHENYU LUO"
+    },
+    {
+      "text": "It showed tonight: me, sitting on my bed, opening this exact door.",
+      "scene": "house",
+      "photo": "https://images.unsplash.com/photo-1673973091805-80b38d4cc341?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "m4bcgrz4jn0",
+      "photo_credit": "Phil Desforges"
+    },
+    {
+      "text": "Painted from underneath the bed.",
+      "scene": "dark",
+      "photo": "https://images.unsplash.com/photo-1536675572774-1b66ac2e26e9?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "vBzJ0UFOA70",
+      "photo_credit": "Martin Adams"
+    }
+  ],
+  "youtube": {
+    "title": "My Advent Calendar Shows Tomorrow Night… #shorts #scarystories",
+    "description": "Don't open tomorrow's advent door tonight. Behind every little door is a tiny painting of my flat, one night ahead.\n\nA new original scary story every night on Whispered After Dark.\n\nPhotos: Bianca Ackermann, Intricate Explorer, Francesco Ungaro, Juan Pablo, Bern Fresen, ZHENYU LUO, Phil Desforges, Martin Adams on Unsplash\n\n#scarystories #horror #creepy #shorts",
+    "tags": [
+      "scary stories",
+      "horror",
+      "creepy",
+      "short horror story",
+      "shorts",
+      "whispered after dark",
+      "christmas horror",
+      "advent calendar horror"
+    ]
+  }
+}
