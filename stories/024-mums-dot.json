@@ -1,0 +1,19 @@
+{
+  "title": "Mum's Dot",
+  "hook_type": "warning",
+  "cards": [
+    {"text": "Never check your mum's location at 3am.", "scene": "house", "photo": "https://images.unsplash.com/photo-1698832579808-0f3ee1c19104?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "wDGhmH5b7O8", "photo_credit": "surya putra"},
+    {"text": "We share locations. Hers says she's in my hotel room, 600 kilometres from home.", "scene": "door", "photo": "https://images.unsplash.com/photo-1777517486402-bc05a6dfa931?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "0t7Rl23jWxU", "photo_credit": "Christopher Stites"},
+    {"text": "I rang her. She answered from bed, half asleep: \"I'm home, love.\"", "scene": "window", "photo": "https://images.unsplash.com/photo-1569690641659-0571a3314835?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "mHa2-Q80ZEw", "photo_credit": "ethan"},
+    {"text": "While she yawned, her dot crept slowly across my room, toward my bed.", "scene": "hallway", "photo": "https://images.unsplash.com/photo-1742623896395-236195856102?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "CcX0QdTMeho", "photo_credit": "Andre DM"},
+    {"text": "My torch showed nothing there, but the carpet beside my bed was pressed flat.", "scene": "house", "photo": "https://images.unsplash.com/photo-1771218830606-266e50394a29?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "Kk1RaMORhJ8", "photo_credit": "Artem Artemov"},
+    {"text": "Then the pillow next to mine sank, slowly, like someone lying down.", "scene": "table", "photo": "https://images.unsplash.com/photo-1618843642491-2a1c23e2c603?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "Wd4agtJgX2s", "photo_credit": "tabitha turner"},
+    {"text": "I whispered, \"Mum, are you really home?\" She went very quiet.", "scene": "window", "photo": "https://images.unsplash.com/photo-1769766407914-88f1cae8fea1?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "VXe2zbkWqVk", "photo_credit": "T"},
+    {"text": "\"Love... why is your dot in my bed?\"", "scene": "dark", "photo": "https://images.unsplash.com/photo-1727188521140-73b87eea144c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "qXLFrGa7ZuY", "photo_credit": "Julian Rösner"}
+  ],
+  "youtube": {
+    "title": "Mum's Location Says She's In My Hotel Room… #shorts #scarystories",
+    "description": "Never check your mum's location at 3am. We share locations. Hers says she's in my hotel room, 600 kilometres from home.\n\nA new original scary story every night on Whispered After Dark.\n\nPhotos: surya putra, Christopher Stites, ethan, Andre DM, Artem Artemov, tabitha turner, T, Julian Rösner on Unsplash\n\n#scarystories #horror #creepy #shorts",
+    "tags": ["scary stories", "horror", "creepy", "short horror story", "shorts", "whispered after dark", "phone horror", "hotel horror"]
+  }
+}
