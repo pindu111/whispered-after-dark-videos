@@ -1,0 +1,19 @@
+{
+  "title": "The Car Wash",
+  "hook_type": "warning",
+  "cards": [
+    {"text": "Never stay in a car wash that stops.", "scene": "door", "photo": "https://images.unsplash.com/photo-1575844611093-ed16474b4f44?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "m0sWPW-1bjg", "photo_credit": "Jan Kopřiva"},
+    {"text": "Mine shuddered to a stop at midnight, lights out, foam over every window.", "scene": "window", "photo": "https://images.unsplash.com/photo-1633014041037-f5446fb4ce99?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "V4b2j7f1dfc", "photo_credit": "mintosko"},
+    {"text": "Then a fingertip squeaked across my windscreen, writing slowly: \"Who's with you?\"", "scene": "note", "photo": "https://images.unsplash.com/photo-1762434202567-27fe5fb644bd?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "LWz8Xkzw_nM", "photo_credit": "Mohammad Alizade"},
+    {"text": "I twisted around. The back seat was empty. I'd come alone.", "scene": "house", "photo": "https://images.unsplash.com/photo-1655811938572-fea6e98fefad?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "flRO0vodEKg", "photo_credit": "Ivan Kazlouskij"},
+    {"text": "Then handprints bloomed in the foam, on every window, one after another.", "scene": "hallway", "photo": "https://images.unsplash.com/photo-1698278966290-be7f7341ce4e?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "me1U0Gdbl_c", "photo_credit": "Josh Tere"},
+    {"text": "The fingertip wrote again, fast and jagged: \"Get out.\"", "scene": "window", "photo": "https://images.unsplash.com/photo-1508204175610-118a256b862d?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "TQpBE7XdRyU", "photo_credit": "Alexandre Guimont"},
+    {"text": "The jets roared back on, rinsing every window clean.", "scene": "door", "photo": "https://images.unsplash.com/photo-1697252312641-561fba5494c8?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "ze_L46_GOaw", "photo_credit": "Andres Leal"},
+    {"text": "Except the handprints. They were on the inside.", "scene": "dark", "photo": "https://images.unsplash.com/photo-1505008469271-9ac194101154?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "ord9XjVng-M", "photo_credit": "Scott Rodgerson"}
+  ],
+  "youtube": {
+    "title": "The Car Wash Stopped With Me Inside… #shorts #scarystories",
+    "description": "Never stay in a car wash that stops. Mine shuddered to a stop at midnight, lights out, foam over every window.\n\nA new original scary story every night on Whispered After Dark.\n\nPhotos: Jan Kopřiva, mintosko, Mohammad Alizade, Ivan Kazlouskij, Josh Tere, Alexandre Guimont, Andres Leal, Scott Rodgerson on Unsplash\n\n#scarystories #horror #creepy #shorts",
+    "tags": ["scary stories", "horror", "creepy", "short horror story", "shorts", "whispered after dark", "car horror", "car wash horror"]
+  }
+}
