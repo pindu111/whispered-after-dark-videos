@@ -1,0 +1,76 @@
+{
+  "title": "Three Flashes",
+  "hook_type": "warning",
+  "cards": [
+    {
+      "text": "Don't trust the hand that taps you underwater.",
+      "scene": "dark",
+      "photo": "https://images.unsplash.com/photo-1597088658419-47c7d022bc26?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "WsEIfYKJkrU",
+      "photo_credit": "Lena Sida"
+    },
+    {
+      "text": "Twenty metres down, Sam's torch glowed ahead of me. Then Sam tapped me from behind.",
+      "scene": "forest",
+      "photo": "https://images.unsplash.com/photo-1647825195815-f077e8cbcaca?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "v3i4BO-oYI0",
+      "photo_credit": "Malek Bee"
+    },
+    {
+      "text": "Her torch was off. She pointed up, hard, away from the light.",
+      "scene": "hallway",
+      "photo": "https://images.unsplash.com/photo-1743656619958-68d85790bdb4?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "DbYga9Ot9sU",
+      "photo_credit": "Ibrahim Shabil"
+    },
+    {
+      "text": "Ahead, the torch flashed three times. Our private signal: \"Help me.\"",
+      "scene": "window",
+      "photo": "https://images.unsplash.com/photo-1589560486059-4abbd1535e9d?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "oUHj0bGtlX8",
+      "photo_credit": "Max Kleinen"
+    },
+    {
+      "text": "Her hand on my wrist was bare. Sam never dives without gloves.",
+      "scene": "door",
+      "photo": "https://images.unsplash.com/photo-1635713005776-71dfe7787c4c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "cORbXYOBOug",
+      "photo_credit": "Andrii Leonov"
+    },
+    {
+      "text": "I let her pull me up. The light followed, flashing faster.",
+      "scene": "forest",
+      "photo": "https://images.unsplash.com/photo-1558470622-bd37a3c489e7?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "bkGwwU_MNow",
+      "photo_credit": "Pawel Czerwinski"
+    },
+    {
+      "text": "On deck, the skipper counted us twice, then looked over the side.",
+      "scene": "house",
+      "photo": "https://images.unsplash.com/photo-1793901919166-e3680f61350c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "sfXs2XjIcVs",
+      "photo_credit": "Hans-Peter Traunig"
+    },
+    {
+      "text": "Below, Sam's torch was still flashing \"Help me.\"",
+      "scene": "dark",
+      "photo": "https://images.unsplash.com/photo-1774192840034-9691a87a6bf3?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "LwDsPayMQ60",
+      "photo_credit": "Ansis Kančs"
+    }
+  ],
+  "youtube": {
+    "title": "My Dive Buddy Was in Two Places at Once… #shorts #scarystories",
+    "description": "Don't trust the hand that taps you underwater. Twenty metres down, Sam's torch glowed ahead of me. Then Sam tapped me from behind.\n\nA new original scary story every night on Whispered After Dark.\n\nPhotos: Lena Sida, Malek Bee, Ibrahim Shabil, Max Kleinen, Andrii Leonov, Pawel Czerwinski, Hans-Peter Traunig, Ansis Kančs on Unsplash\n\n#scarystories #horror #creepy #shorts",
+    "tags": [
+      "scary stories",
+      "horror",
+      "creepy",
+      "short horror story",
+      "shorts",
+      "whispered after dark",
+      "ocean horror",
+      "scuba diving horror"
+    ]
+  }
+}
