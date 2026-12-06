@@ -1,0 +1,14 @@
+{
+  "title": "Don't Let Them In | 7 Scary Stories + 1 Exclusive",
+  "teaser": "A museum exhibit that copies the night guard's bedroom, a car wash that stops at midnight, and a house-sitter whose employers keep coming home early.",
+  "stories": [
+    "stories/022-the-night-exhibit.json",
+    "stories/023-tomorrows-door.json",
+    "stories/024-mums-dot.json",
+    "stories/025-the-car-wash.json",
+    "stories/026-the-night-dryer.json",
+    "stories/027-working-from-home.json",
+    "stories/028-three-flashes.json"
+  ],
+  "exclusive": "weekly/2026-12-06/exclusive.json"
+}
