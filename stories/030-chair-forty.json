@@ -1,0 +1,20 @@
+{
+  "title": "Chair Forty",
+  "hook_type": "question",
+  "cards": [
+    {"text": "Why is my brother riding down twice?", "scene": "window", "photo": "https://images.unsplash.com/photo-1767516232048-8cae4e3bd4b7?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "I0IcFDwOsmM", "photo_credit": "Axel García"},
+    {"text": "He radioed, \"Last one down, chair forty.\" But chair thirty-nine brought him first.", "scene": "note", "photo": "https://images.unsplash.com/photo-1583790206831-0e6515d14133?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "r-NKY-s9O-8", "photo_credit": "Michal Mokrzycki"},
+    {"text": "Same red jacket, same goggles. But it sat stiff, with unmelted snow piled on its lap.", "scene": "hallway", "photo": "https://images.unsplash.com/photo-1690697426166-b4269397cc95?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "ebMlJ-MuNo8", "photo_credit": "Simon Hoke"},
+    {"text": "It never lifted the bar. It just swung around, back up the mountain.", "scene": "forest", "photo": "https://images.unsplash.com/photo-1542650275-83bcb6a22be9?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "nQdPvCe_SsA", "photo_credit": "Yann Allegre"},
+    {"text": "I radioed my brother. He went quiet, then whispered, \"Stop the lift.\"", "scene": "table", "photo": "https://images.unsplash.com/photo-1675189692464-68d10c2dfc09?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "6J6wK7Lgflc", "photo_credit": "Leo_Visions"},
+    {"text": "I slammed the red button. Every chair froze, rocking, out in the dark.", "scene": "door", "photo": "https://images.unsplash.com/photo-1518467946652-b194dd6dd321?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "dG8d8JYnnvA", "photo_credit": "William Topa"},
+    {"text": "Over the radio, metal creaked. \"It's turned around. It's looking at me.\"", "scene": "window", "photo": "https://images.unsplash.com/photo-1759060715684-a49b5e5484cd?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "oJOQH72Pig0", "photo_credit": "Daniel Seel"},
+    {"text": "Then static. My torch found chair thirty-nine, swinging, empty.", "scene": "forest", "photo": "https://images.unsplash.com/photo-1771780381425-377055add090?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "XDI4V4lcs5A", "photo_credit": "Mircea Solomiea"},
+    {"text": "Chair forty had two riders.", "scene": "dark", "photo": "https://images.unsplash.com/photo-1676229825140-c802b0a23053?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "jgsU_9M5fCY", "photo_credit": "Elliott Ledain"}
+  ],
+  "youtube": {
+    "title": "My Brother Came Down the Lift Twice… #shorts #scarystories",
+    "description": "Why is my brother riding down twice? He radioed, \"Last one down, chair forty.\" But chair thirty-nine brought him first.\n\nA new original scary story every night on Whispered After Dark.\n\nPhotos: Axel García, Michal Mokrzycki, Simon Hoke, Yann Allegre, Leo_Visions, William Topa, Daniel Seel, Mircea Solomiea, Elliott Ledain on Unsplash\n\n#scarystories #horror #creepy #shorts",
+    "tags": ["scary stories", "horror", "creepy", "short horror story", "shorts", "whispered after dark", "ski lift horror", "mountain horror"]
+  }
+}
