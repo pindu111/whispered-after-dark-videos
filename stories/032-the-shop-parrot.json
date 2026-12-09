@@ -1,0 +1,20 @@
+{
+  "title": "The Shop Parrot",
+  "hook_type": "warning",
+  "cards": [
+    {"text": "Don't listen to what the parrot learned overnight.", "scene": "window", "photo": "https://images.unsplash.com/photo-1765990228523-c3fba3d2e6a4?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "bH-NCHtigxA", "photo_credit": "Tómas Rekstad"},
+    {"text": "I'm the only one with a key to the pet shop where Biscuit lives.", "scene": "door", "photo": "https://images.unsplash.com/photo-1781450077130-aa5d64171342?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "mN3s5cwGRTk", "photo_credit": "Barney Goodman"},
+    {"text": "This morning, she greeted me in a man's voice: \"Again. Slower.\"", "scene": "table", "photo": "https://images.unsplash.com/photo-1656744638275-dae16287ba56?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "ZCoDsGxG6dM", "photo_credit": "Oleksandr Kuzmin"},
+    {"text": "Next morning: \"How does she laugh?\" Then Biscuit laughed. My laugh.", "scene": "hallway", "photo": "https://images.unsplash.com/photo-1565338441575-78707da1528c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "wim1htSwf8Y", "photo_credit": "Maurits Bausenhart"},
+    {"text": "Today, in his voice: \"What does she call her mum?\"", "scene": "note", "photo": "https://images.unsplash.com/photo-1711003175920-a6e705bb72b7?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "nLNbYcXNnek", "photo_credit": "Feodor Chistyakov"},
+    {"text": "So last night, I hid my phone behind the counter, recording.", "scene": "table", "photo": "https://images.unsplash.com/photo-1780398645489-85968d809196?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "oCUAaEGJIos", "photo_credit": "Vova Drozdey"},
+    {"text": "At 3:12, Biscuit said, \"Night, gorgeous,\" in my voice, like I do at lockup.", "scene": "hallway", "photo": "https://images.unsplash.com/photo-1634413102755-041e59aead9b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "qaOh9NS7Bfk", "photo_credit": "Beth Stevenson"},
+    {"text": "A man's whisper repeated it. Flat. Then softer. Then over and over.", "scene": "window", "photo": "https://images.unsplash.com/photo-1627920971840-0fdb095e533f?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "2XryiA5SJd0", "photo_credit": "Noel Wong"},
+    {"text": "She's not learning his voice. He's learning mine.", "scene": "dark", "photo": "https://images.unsplash.com/photo-1585150368650-bd54e80828be?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb", "photo_id": "mmLEOIyqCZU", "photo_credit": "Evie S."}
+  ],
+  "youtube": {
+    "title": "Never Listen to What the Shop Parrot Learned… #shorts #scarystories",
+    "description": "Don't listen to what the parrot learned overnight. I'm the only one with a key to the pet shop where Biscuit lives.\n\nA new original scary story every night on Whispered After Dark.\n\nPhotos: Tómas Rekstad, Barney Goodman, Oleksandr Kuzmin, Maurits Bausenhart, Feodor Chistyakov, Vova Drozdey, Beth Stevenson, Noel Wong, Evie S. on Unsplash\n\n#scarystories #horror #creepy #shorts",
+    "tags": ["scary stories", "horror", "creepy", "short horror story", "shorts", "whispered after dark", "parrot horror", "pet shop horror"]
+  }
+}
