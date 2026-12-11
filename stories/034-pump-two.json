@@ -1,0 +1,76 @@
+{
+  "title": "Pump Two",
+  "hook_type": "rule",
+  "cards": [
+    {
+      "text": "Never serve a car with your own plates.",
+      "scene": "note",
+      "photo": "https://images.unsplash.com/photo-1617195737496-bc30194e3a19?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "z0rL2Kfxf7w",
+      "photo_credit": "Ouael Ben Salah"
+    },
+    {
+      "text": "At 3:12, my own car pulled into pump two. Mine was parked out back.",
+      "scene": "window",
+      "photo": "https://images.unsplash.com/photo-1487803556724-cb9f0b8151d1?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "lP1RhcNrENM",
+      "photo_credit": "Khamkéo"
+    },
+    {
+      "text": "The driver wore my grey work hoodie, the one with the bleach stain.",
+      "scene": "hallway",
+      "photo": "https://images.unsplash.com/photo-1646633632840-1c95d61c909e?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "qI8TEjgk7xI",
+      "photo_credit": "Visual Karsa"
+    },
+    {
+      "text": "He tapped a card on the pump. My phone buzzed: \"Fuel, $62.40.\"",
+      "scene": "table",
+      "photo": "https://images.unsplash.com/photo-1592806088932-05058af0ad8d?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "JXXdS4gbCTI",
+      "photo_credit": "Adrian Swancar"
+    },
+    {
+      "text": "On the camera feed, he looked straight up into the lens. He had my face.",
+      "scene": "window",
+      "photo": "https://images.unsplash.com/photo-1629800920261-e366e39f50a7?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "5h2x_mHmsLc",
+      "photo_credit": "Mathias Reding"
+    },
+    {
+      "text": "He knocked on the night window and smiled: \"Long shift, mate. I'll head home first.\"",
+      "scene": "door",
+      "photo": "https://images.unsplash.com/photo-1567688993206-43c34131b21f?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "aJOslo_ZuWM",
+      "photo_credit": "ERIC ZHU"
+    },
+    {
+      "text": "Out back, my parking spot was empty. The bitumen was still warm.",
+      "scene": "forest",
+      "photo": "https://images.unsplash.com/photo-1760160134638-2c0eaa2ea378?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "KEMzZIl5Vbs",
+      "photo_credit": "Eric Stoynov"
+    },
+    {
+      "text": "My wife texted: \"Home early? Come to bed.\"",
+      "scene": "dark",
+      "photo": "https://images.unsplash.com/photo-1796065064657-b379f64191fe?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "vAiIumJ2A0g",
+      "photo_credit": "Jan Frank"
+    }
+  ],
+  "youtube": {
+    "title": "My Own Car Pulled Into My Servo at 3am… #shorts #scarystories",
+    "description": "Never serve a car with your own plates. At 3:12, my own car pulled into pump two. Mine was parked out back.\n\nA new original scary story every night on Whispered After Dark.\n\nPhotos: Ouael Ben Salah, Khamkéo, Visual Karsa, Adrian Swancar, Mathias Reding, ERIC ZHU, Eric Stoynov, Jan Frank on Unsplash\n\n#scarystories #horror #creepy #shorts",
+    "tags": [
+      "scary stories",
+      "horror",
+      "creepy",
+      "short horror story",
+      "shorts",
+      "whispered after dark",
+      "night shift horror",
+      "petrol station horror"
+    ]
+  }
+}
