@@ -1,0 +1,14 @@
+{
+  "title": "Don't Listen to These After Midnight | 8 Original Horror Stories",
+  "teaser": "A Christmas elf that moves itself, a brother who rides the ski lift down twice, and a parrot learning a stranger's voice. Plus an exclusive story from a remote island where the nightly headcount keeps coming out wrong.",
+  "stories": [
+    "stories/029-the-christmas-elf.json",
+    "stories/030-chair-forty.json",
+    "stories/031-grandads-whistle.json",
+    "stories/032-the-shop-parrot.json",
+    "stories/033-the-night-photos.json",
+    "stories/034-pump-two.json",
+    "stories/035-the-talk-light.json"
+  ],
+  "exclusive": "weekly/2026-12-13/exclusive.json"
+}

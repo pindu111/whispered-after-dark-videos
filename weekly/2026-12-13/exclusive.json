@@ -1,0 +1,237 @@
+{
+  "title": "The Fifth Voice",
+  "hook_type": "warning",
+  "cards": [
+    {
+      "text": "Never do the night headcount with the lights off.",
+      "scene": "window",
+      "photo": "https://images.unsplash.com/photo-1515021863624-9b325c51faab?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "qluz8quWa5Q",
+      "photo_credit": "Thom Holmes"
+    },
+    {
+      "text": "There are four of us on this island, and the ship isn't back until spring.",
+      "scene": "house",
+      "photo": "https://images.unsplash.com/photo-1646371645751-65bbd5d486a4?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "hWNPhabKp9Q",
+      "photo_credit": "Jonathan Gagnon"
+    },
+    {
+      "text": "I'm Tess, the weather observer in a steel hut on a bare rock in the Southern Ocean.",
+      "scene": "window",
+      "photo": "https://images.unsplash.com/photo-1772990915003-db1f6095d7f7?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "vDzfwRgfYPg",
+      "photo_credit": "Mathis Mauprivez"
+    },
+    {
+      "text": "Ana runs the station, and she has one rule: every night at ten, we each say our name.",
+      "scene": "table",
+      "photo": "https://images.unsplash.com/photo-1791124906757-3af4c2c2cfc2?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "I-26oPAmFC0",
+      "photo_credit": "Thảo Phạm"
+    },
+    {
+      "text": "Joel, the mechanic, always whistles his name, off-key, just to make her sigh.",
+      "scene": "hallway",
+      "photo": "https://images.unsplash.com/photo-1786397682905-93867b8b384d?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "XnbUi5WI4oQ",
+      "photo_credit": "Spencer Liao"
+    },
+    {
+      "text": "By the airlock stand four pairs of red boots, each labelled in masking tape.",
+      "scene": "door",
+      "photo": "https://images.unsplash.com/photo-1611193876764-7611520c8582?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "uNv3qJSnK7Y",
+      "photo_credit": "Andrew George"
+    },
+    {
+      "text": "In June, the worst storm of the winter hit while I was out at the weather mast.",
+      "scene": "forest",
+      "photo": "https://images.unsplash.com/photo-1542601098-8fc114e148e2?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "PzhmEp_aDU4",
+      "photo_credit": "Aditya Vyas"
+    },
+    {
+      "text": "I don't remember the walk back. Just the airlock beeping, and my bare, frozen feet.",
+      "scene": "hallway",
+      "photo": "https://images.unsplash.com/photo-1677131757262-8b8b6f2a1135?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "HfRZQzAZ0cg",
+      "photo_credit": "Alexander Fastovets"
+    },
+    {
+      "text": "That night the generator died, so Ana did the headcount in pitch dark.",
+      "scene": "table",
+      "photo": "https://images.unsplash.com/photo-1616163527093-41acfce459ce?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "d-8_X7Ffxj4",
+      "photo_credit": "Peter Herrmann"
+    },
+    {
+      "text": "\"Ana.\" \"Joel.\" \"Bram.\" \"Tess.\" Then a fifth voice, hoarse and quiet: \"Tess.\"",
+      "scene": "dark",
+      "photo": "https://images.unsplash.com/photo-1685342654383-584d56907425?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "XCnqwORjlWg",
+      "photo_credit": "Tawseem Hakak"
+    },
+    {
+      "text": "When the lights came back, there were four of us, staring at each other.",
+      "scene": "table",
+      "photo": "https://images.unsplash.com/photo-1565180141371-e81865da8cd0?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "zJPYsh9jAsk",
+      "photo_credit": "Anantha Krishna A"
+    },
+    {
+      "text": "Joel said it was an echo off the steel walls. Ana didn't laugh.",
+      "scene": "house",
+      "photo": "https://images.unsplash.com/photo-1602223876473-c37ee6c2a4e2?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "wN88lyVXtO0",
+      "photo_credit": "engin akyurt"
+    },
+    {
+      "text": "Next morning, the airlock log showed it had opened at 3:12am. Nobody owned up.",
+      "scene": "note",
+      "photo": "https://images.unsplash.com/photo-1769791367981-8ca8e0d400a8?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "faJHHXut9fg",
+      "photo_credit": "Alexandr Popadin"
+    },
+    {
+      "text": "And by the airlock stood a fifth pair of boots, soaked through, with no name.",
+      "scene": "door",
+      "photo": "https://images.unsplash.com/photo-1613673719475-70ba1f644716?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "S4NeI6Fn0L8",
+      "photo_credit": "Rico Van de Voorde"
+    },
+    {
+      "text": "They were my size. Mine had gone missing the night of the storm.",
+      "scene": "hallway",
+      "photo": "https://images.unsplash.com/photo-1516825295207-81549bdd014c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "rzCi3mD-6ho",
+      "photo_credit": "Isaac Davis"
+    },
+    {
+      "text": "After that, Ana made us count twice: once with the lights on, once in the dark.",
+      "scene": "table",
+      "photo": "https://images.unsplash.com/photo-1728072074686-cd8f8f2baf3a?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "wOXo5dPUIHg",
+      "photo_credit": "Austin"
+    },
+    {
+      "text": "Lights on, we were always four. Lights off, the fifth voice always said \"Tess,\" right after me.",
+      "scene": "dark",
+      "photo": "https://images.unsplash.com/photo-1541351555222-2625e7c3adda?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "kqgC_6j6AaA",
+      "photo_credit": "Fujiphilm"
+    },
+    {
+      "text": "Every night at 3:12, the airlock beeped, and wet bootprints crept down the corridor.",
+      "scene": "hallway",
+      "photo": "https://images.unsplash.com/photo-1736664031618-26133b0f8eaf?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "CZFq3AjZObM",
+      "photo_credit": "Alpha Perspective"
+    },
+    {
+      "text": "They stopped outside my door, toes facing in, like someone waiting to be let in.",
+      "scene": "door",
+      "photo": "https://images.unsplash.com/photo-1771354959667-96360bf59eab?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "NfyeP5Bcvd8",
+      "photo_credit": "Clay Banks"
+    },
+    {
+      "text": "Joel stopped whistling his name. He just said it, flat, watching me.",
+      "scene": "table",
+      "photo": "https://images.unsplash.com/photo-1759338069275-333580793462?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "rFlds8vzil0",
+      "photo_credit": "Peter Herrmann"
+    },
+    {
+      "text": "Bram checked my hands and said they were colder than the snow outside.",
+      "scene": "house",
+      "photo": "https://images.unsplash.com/photo-1548097160-627fd636ee56?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "LSUuu25azuM",
+      "photo_credit": "Osman Rana"
+    },
+    {
+      "text": "Then Joel found it: ice inside the airlock sensor, setting it off every night.",
+      "scene": "note",
+      "photo": "https://images.unsplash.com/photo-1763318156213-37e41cd0dfec?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "U8H8UWciIqU",
+      "photo_credit": "Gabriela"
+    },
+    {
+      "text": "And the spare boots were on last year's stores list. Someone had just left them out.",
+      "scene": "door",
+      "photo": "https://images.unsplash.com/photo-1786017292370-d8da2aac2af7?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "SwkTHcKI27Y",
+      "photo_credit": "Ashton Christiansen"
+    },
+    {
+      "text": "Joel fitted a new sensor, and for five nights, the airlock stayed silent.",
+      "scene": "window",
+      "photo": "https://images.unsplash.com/photo-1778705635115-e79ecb1a88e0?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "nQ3UCGYP8Pk",
+      "photo_credit": "Mark Ashford"
+    },
+    {
+      "text": "Lights off, the count came out at four. Joel whistled his name again.",
+      "scene": "table",
+      "photo": "https://images.unsplash.com/photo-1565197647301-700dda00ec66?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "rBe4pPfw_-s",
+      "photo_credit": "Narges Pms"
+    },
+    {
+      "text": "I slept straight through until morning for the first time since June.",
+      "scene": "house",
+      "photo": "https://images.unsplash.com/photo-1766465405501-ab1cce22d097?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "l7ZMB2D4THI",
+      "photo_credit": "AZUKI .V"
+    },
+    {
+      "text": "On the sixth night, the lights went off for the count, and I waited my turn.",
+      "scene": "dark",
+      "photo": "https://images.unsplash.com/photo-1507348762124-e7e0afcc0943?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "C8wMHAyUFbQ",
+      "photo_credit": "Jenny Huang"
+    },
+    {
+      "text": "\"Ana.\" \"Joel.\" \"Bram.\" Then, before I could speak: \"Tess.\" From the airlock.",
+      "scene": "table",
+      "photo": "https://images.unsplash.com/photo-1555670120-8189b33022e4?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "yw3az7WK4_Y",
+      "photo_credit": "Ross Sneddon"
+    },
+    {
+      "text": "The new sensor beeped. Slow, wet footsteps crossed the floor and stopped behind my chair.",
+      "scene": "hallway",
+      "photo": "https://images.unsplash.com/photo-1759775503292-b1d4cb8434d4?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "RHA8mcXCgWg",
+      "photo_credit": "Ivan Baton"
+    },
+    {
+      "text": "Ana whispered, \"Everyone. Say your name again.\"",
+      "scene": "dark",
+      "photo": "https://images.unsplash.com/photo-1634335572482-c43700ecbc23?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "iDF0FXUxGhE",
+      "photo_credit": "Viktor Forgacs"
+    },
+    {
+      "text": "I said, \"Tess.\" Right behind me, a cracked, frozen voice said it with me.",
+      "scene": "table",
+      "photo": "https://images.unsplash.com/photo-1634708932237-f91314e85fe5?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "wvxrQbFDSVk",
+      "photo_credit": "Annie Spratt"
+    },
+    {
+      "text": "The lights came on. All three of them were staring at me. Not behind me.",
+      "scene": "window",
+      "photo": "https://images.unsplash.com/photo-1770107830642-e558ba346a49?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "xfXDRn7n8zA",
+      "photo_credit": "Ilya Semenov"
+    },
+    {
+      "text": "I've been answering to her name since June.",
+      "scene": "dark",
+      "photo": "https://images.unsplash.com/photo-1768215241564-cee8a532c772?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "k0EAfDGvlf4",
+      "photo_credit": "Cindy Bartillon"
+    }
+  ]
+}
