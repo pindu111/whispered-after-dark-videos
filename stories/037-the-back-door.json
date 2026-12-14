@@ -1,0 +1,76 @@
+{
+  "title": "The Back Door",
+  "hook_type": "warning",
+  "cards": [
+    {
+      "text": "Don't answer when your doorbell says it's Mum.",
+      "scene": "door",
+      "photo": "https://images.unsplash.com/photo-1626736748712-ab382559fbd1?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "7-YF65TSpW4",
+      "photo_credit": "Erica Marsland Huynh"
+    },
+    {
+      "text": "Midnight: \"Familiar face at front door: Mum.\" But Mum's been staying with me since Friday.",
+      "scene": "house",
+      "photo": "https://images.unsplash.com/photo-1663408319620-3551f425c81e?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "hfEn4mRi3u0",
+      "photo_credit": "Aditya Chinchure"
+    },
+    {
+      "text": "On the camera, Mum stood on the porch, drenched, like she'd been out there for days.",
+      "scene": "door",
+      "photo": "https://images.unsplash.com/photo-1594087588915-6aa3c388474f?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "luaa13lUwuk",
+      "photo_credit": "Brian Stalter"
+    },
+    {
+      "text": "Beside me on the couch, Mum kept doing her crossword. \"Don't open it, love.\"",
+      "scene": "table",
+      "photo": "https://images.unsplash.com/photo-1769421821920-1eddc99ec71b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "ytGk9Q2IpEU",
+      "photo_credit": "Andrey Soldatov"
+    },
+    {
+      "text": "Porch Mum leaned close to the lens and mouthed two words: \"Check Friday.\"",
+      "scene": "window",
+      "photo": "https://images.unsplash.com/photo-1633194883650-df448a10d554?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "zdjZ4kCaJaY",
+      "photo_credit": "James Yarema"
+    },
+    {
+      "text": "Beside me, the pen stopped scratching. \"Give me the phone, love.\"",
+      "scene": "house",
+      "photo": "https://images.unsplash.com/photo-1564078516393-cf04bd966897?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "rEJxpBskj3Q",
+      "photo_credit": "Roberto Nickson"
+    },
+    {
+      "text": "I scrolled back to Friday. One alert, at 2:13am.",
+      "scene": "note",
+      "photo": "https://images.unsplash.com/photo-1766218318751-d624f1a11904?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "aLIODbGmtxQ",
+      "photo_credit": "Mehedi Hasan"
+    },
+    {
+      "text": "\"Unknown face at the back door.\"",
+      "scene": "dark",
+      "photo": "https://images.unsplash.com/photo-1644253056661-deb92f2786b8?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb",
+      "photo_id": "TnKm-u7RcpM",
+      "photo_credit": "Krzysztof Hepner"
+    }
+  ],
+  "youtube": {
+    "title": "My Doorbell Says Mum's Outside. She's Beside Me… #shorts #scarystories",
+    "description": "Don't answer when your doorbell says it's Mum. Midnight: \"Familiar face at front door: Mum.\" But Mum's been staying with me since Friday.\n\nA new original scary story every night on Whispered After Dark.\n\nPhotos: Erica Marsland Huynh, Aditya Chinchure, Brian Stalter, Andrey Soldatov, James Yarema, Roberto Nickson, Mehedi Hasan, Krzysztof Hepner on Unsplash\n\n#scarystories #horror #creepy #shorts",
+    "tags": [
+      "scary stories",
+      "horror",
+      "creepy",
+      "short horror story",
+      "shorts",
+      "whispered after dark",
+      "doorbell camera horror",
+      "smart home horror"
+    ]
+  }
+}
